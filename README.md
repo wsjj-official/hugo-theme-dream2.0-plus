@@ -1,5 +1,9 @@
 # hugo-theme-dream2.0-plus
 
+**在线演示（Demo）：<https://www.wsjj.top>**
+
+![screenshot](https://raw.githubusercontent.com/wsjj-official/hugo-theme-dream2.0-plus/main/images/screenshot.png)
+
 > **这是 [halo-theme-dream2.0-plus](https://github.com/hcjike/halo-theme-dream2.0-plus) 的 Hugo 移植版（非官方）。**
 > 原主题是为 Halo 2.x 写的，本仓库把它完整搬到了 Hugo：保留原主题的 CSS / JS / 图标 / 光标 / 特效脚本，重写了模板层（Thymeleaf → Go Template），并把 Halo 专有功能换成了 Hugo 生态里的等价实现。
 
@@ -209,3 +213,46 @@ Halo 有些能力是平台提供的，Hugo 里没有，做了等价替代：
 ## License
 
 [MIT](./LICENSE) — 版权归原作者所有，移植部分同样以 MIT 发布。
+
+
+---
+
+## English
+
+**hugo-theme-dream2.0-plus** is an unofficial **Hugo port** of the Halo theme
+[halo-theme-dream2.0-plus](https://github.com/hcjike/halo-theme-dream2.0-plus) by hcjike.
+All visual design, CSS, icon fonts, cursor styles and effect scripts come from the original
+theme (MIT). Only the template layer was rewritten: Thymeleaf → Go templates, and
+Halo platform features were replaced with Hugo-native equivalents (Twikoo comments,
+JSON index search, Chroma highlighting, orbit page transition).
+
+**Live demo:** <https://www.wsjj.top>
+
+![thumbnail](https://raw.githubusercontent.com/wsjj-official/hugo-theme-dream2.0-plus/main/images/tn.png)
+
+### Install
+
+```bash
+git submodule add https://github.com/wsjj-official/hugo-theme-dream2.0-plus.git themes/dream2-plus
+```
+
+```toml
+# hugo.toml
+theme = 'dream2-plus'
+```
+
+### Why it should be listed as a separate theme
+
+- It is a **cross-platform port** (Halo → Hugo), not a Hugo fork: the original theme is not
+  available for Hugo users at all, so this port does not duplicate any existing Hugo theme.
+- The template layer (14 layouts + 12 partials), search index, comment integration,
+  TOC jumping, dual-theme code highlighting and mobile drawer were written from scratch.
+- Licensed MIT, with original copyright notices preserved in `LICENSE`.
+
+### Features
+
+Three-column layout · carousel · article cards · floating TOC with scroll-spy ·
+light/dark/system color scheme · Chroma dual-theme code blocks with copy button ·
+Twikoo comments · client-side search (`/index.json`) · APlayer + Meting music widget ·
+Live2D widget · archives/categories/tags/moments/gallery/friends/404 pages ·
+orbit page transition · footer with ICP slots and configurable badges.

@@ -545,3 +545,10 @@ body.nav-open { overflow: hidden; }
   }
   .container .columns { width: 100% !important; }
 }
+
+
+/* logo 明暗互斥 logo 明暗互斥 */
+.logo-title .logo-img-dark { display: none; }
+html.night .logo-title .logo-img { display: none; }
+html.night .logo-title .logo-img-dark { display: inline-block; }
+.logo-title img { max-height: 28px; width: auto; }

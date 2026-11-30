@@ -6,9 +6,10 @@ theme = 'dream2-plus'
   author = '示例作者'
   description = '这是 hugo-theme-dream2.0-plus 的示例站点'
   subtitle = 'Example Site'
-  avatar = 'images/avatar.svg'
-  logo = '/images/logo.svg'
+  avatar = '/images/avatar.png'
+  logo = '/images/logo.png'
   stats = false
+  footer_badges = '<a href="https://themes.gohugo.io" target="_blank"><img src="/images/logo.png" alt="badge" style="height:15px"></a>'
 
 [params.live2d]
   enable = false

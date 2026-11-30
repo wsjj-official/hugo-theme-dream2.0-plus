@@ -32,10 +32,10 @@ basic_info:
   document_visible_title: 好耶^v^
   record_number: 示例ICP备00000000号-1
   page_switch_animation: true
-  index_inform: 不管现在有多么悲伤，今后还是会顺利长大。所以别担心，未来一点都不可怕！---《铃芽之旅》
+  index_inform: 这是一条示例提示条，可在 data 里替换成你想要的句子。
   record_number_ps: 示例公网安备 00000000000000号
   lazy_enable: false
-  night_logo: https://cdn.example.com/placeholder/cover.png
+  night_logo: /images/logo-dark.png
   cloud_by_url: https://curl.qcloud.com/WcMApdVH
   website_time: 2022-05-18T00:00
   show_visit: true
@@ -94,22 +94,21 @@ basic_style:
   web_font: custom
   enable_banner: image
   carousel_options:
-  - title: 【容器应用系列教程】Kubernetes V1.25.11版本集群部署Docker作为容器引擎(Centos7)
-    url: https://www.example.com/archives/163
-    image: https://cdn.example.com/placeholder/cover.png
-    target: _blank
-  - title: 基于Kubernetes1.20.7部署高可用集群
-    url: https://www.example.com/archives/kubernetes
-    image: https://cdn.example.com/placeholder/cover.png
-    target: _blank
-  - title: 在Windows系统上使用WSL部署vLLM开源大模型框架
-    url: https://www.example.com/archives/vllm
-    image: https://cdn.example.com/placeholder/cover.png
-    target: _blank
-    keyword: ''
+  - title: 示例文章 A：主题功能总览
+    url: https://www.example.com/archives/a/
+    image: /images/cover.png
+    target: _self
+  - title: 示例文章 B：代码高亮与目录
+    url: https://www.example.com/archives/b/
+    image: /images/cover.png
+    target: _self
+  - title: 示例文章 C：侧栏小组件
+    url: https://www.example.com/archives/c/
+    image: /images/cover.png
+    target: _self
   background_pc: https://api.sretna.cn/api/scenery/auto
   banner_description: Example Blog
-  banner_image: https://cdn.example.com/placeholder/cover.png
+  banner_image: /images/cover.png
   custom_font: https://cdn.example.com/placeholder/font.ttf
   keyword: ''
   night_background_mobile: https://api.sretna.cn/api/scenery/auto
@@ -165,7 +164,7 @@ sidebar:
   music_mode: playlist
   recent_posts_pinned: false
   recent_posts_more: true
-  enable_color_character: true
+  enable_color_character: 一句话简介，显示在个人卡与手机抽屉里。
   recent_posts_num: 5
   recent_comments_num: 5
   categories_more: true
@@ -184,7 +183,7 @@ sidebar:
     wechat_img_face_color: '#07c261'
     wechat_url: #
     wechat_img_back_color: '#ffffff'
-    wechat_img_back: https://cdn.example.com/placeholder/cover.png
+    wechat_img_back: /images/wechat.png
     keyword: ''
   tags_num: '18'
   enable_tag_color: true
@@ -193,7 +192,7 @@ sidebar:
   - type: notice
     position: right
     hide: is-not-hidden
-    content: 恢复更新啦！
+    content: 这里是公告区域，可在 data 里修改
   - type: toc
     position: left
     hide: is-not-hidden
@@ -273,14 +272,14 @@ sidebar:
   notice_show_mode: index
   enable_tagcloud_color: true
   providerMirror: https://cravatar.cn/avatar/{hash}
-  netease_playlist_id: '8043180114'
+  netease_playlist_id: '0000000000'
   categories_names:
   - '426'
   - '540'
   - '440'
   - '225'
   show_tagcloud_style: false
-  color_character: 一件事情是幸福还是不幸，关键是你怎么去看。
+  color_character: 一句话简介，显示在个人卡与手机抽屉里。
   countdown_date: '2022-05-11'
   profile_theme_button: 关注我|https://space.bilibili.com/0000000
 page_config:
