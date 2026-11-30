@@ -1,0 +1,19 @@
+name = "hugo-theme-dream2.0-plus"
+license = "MIT"
+licenselink = "https://github.com/hcjike/halo-theme-dream2.0-plus/blob/master/LICENSE"
+description = "Halo 主题 Dream2.0 Plus 的 Hugo 移植版：三栏布局、侧栏小组件、Live2D、音乐播放器、目录跳转、代码高亮双主题、Twikoo 评论。"
+homepage = "https://github.com/wsjj-official/hugo-theme-dream2.0-plus"
+demosite = ""
+tags = ["blog", "dark mode", "live2d", "toc", "twikoo", "music"]
+features = ["blog", "search", "comments", "music", "live2d", "dark-mode", "syntax-highlighting"]
+min_version = "0.120.0"
+
+[author]
+  name = "示例站长（Hugo 移植）"
+  homepage = "https://www.example.com"
+
+[original]
+  name = "halo-theme-dream2.0-plus"
+  author = "hcjike"
+  homepage = "https://github.com/hcjike/halo-theme-dream2.0-plus"
+  note = "视觉设计与前端资源来自原 Halo 主题，本仓库仅为 Hugo 移植"

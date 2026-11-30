@@ -1,0 +1,29 @@
+baseURL = 'https://example.com/'
+title = 'Dream2 Plus · Hugo 示例站'
+theme = 'dream2-plus'
+
+[params]
+  author = '示例作者'
+  description = '这是 hugo-theme-dream2.0-plus 的示例站点'
+  subtitle = 'Example Site'
+  avatar = 'images/avatar.svg'
+  logo = '/images/logo.svg'
+  stats = false
+
+[params.live2d]
+  enable = false
+
+[params.twikoo]
+  enable = false
+  envId = ''
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+    style = 'xcode'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']

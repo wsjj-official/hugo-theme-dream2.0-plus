@@ -1,0 +1,57 @@
+{{- $d := site.Data.dream2plus -}}
+{{- $info := $d.basic_info -}}
+{{- $style := $d.basic_style -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} - {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta name="author" content="{{ site.Params.author }}">
+<meta name="theme-color" content="{{ $style.theme_color | default "#50bfff" }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- with .OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{- end }}
+{{ partial "favicon.html" . }}
+
+<script>
+  // 主题模式：优先用户手动选择（localStorage.night，与主题 JS 共用），否则按配置 default_theme
+  //   default_theme = 'dark'   → 永远黑夜
+  //   default_theme = 'light'  → 永远白天
+  //   default_theme = 'system' → 跟随系统 prefers-color-scheme
+  (function () {
+    try {
+      var sys = '{{ site.Data.dream2plus.basic_style.default_theme | default "system" }}';
+      var stored = localStorage.getItem('night');
+      var isNight;
+      if (stored === 'true' || stored === 'false') {
+        isNight = stored === 'true';
+      } else if (sys === 'dark') {
+        isNight = true;
+      } else if (sys === 'light') {
+        isNight = false;
+      } else {
+        isNight = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      }
+      var html = document.documentElement;
+      html.classList.toggle('night', isNight);
+      html.classList.toggle('light', !isNight);
+      html.setAttribute('night', isNight ? 'true' : 'false');
+      html.classList.toggle('color-scheme-dark', isNight);
+      html.classList.toggle('color-scheme-light', !isNight);
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="/assets/css/remixicon.min.css?v=1.26.1">
+<link rel="stylesheet" href="/assets/css/theme.min.css?v=1.26.1">
+<link rel="stylesheet" href="/assets/css/style.min.css?v=1.26.1">
+{{- if .IsPage }}
+<link rel="stylesheet" href="/assets/css/post.min.css?v=1.26.1">
+{{- end }}
+<link rel="stylesheet" href="/assets/lib/aplayer@1.10.1/APlayer.min.css?v=1.26.1">
+<link rel="stylesheet" href="/css/dream2-custom.css">
+<link rel="stylesheet" href="/css/chroma.css">
+{{- if $info.lazy_enable }}
+<link rel="stylesheet" href="/assets/lib/qmsg/qmsg.min.css?v=1.26.1">
+{{- end }}
