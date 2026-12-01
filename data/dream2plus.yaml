@@ -1,5 +1,5 @@
 basic_info:
-  metadata_name: example
+  metadata_name: wangshengjj
   footer_layout:
   - line:
     - type: copyright
@@ -26,16 +26,16 @@ basic_info:
   menu_center: false
   global_time_format: yyyy-MM-dd
   footer_center: true
-  cdn_by_logo: https://cdn.example.com/placeholder/cdn-logo.png
-  cloud_by_logo: https://cdn.example.com/placeholder/cloud-logo.png
+  cdn_by_logo: https://cos.wsjj.top/halo/youpaiyun.png
+  cloud_by_logo: https://cos.wsjj.top/halo/5643ddeb214f52e1413702bba543b379.jpeg
   show_upvote: true
   document_visible_title: 好耶^v^
-  record_number: 示例ICP备00000000号-1
+  record_number: 蒙ICP备2022001904号-2
   page_switch_animation: true
-  index_inform: 这是一条示例提示条，可在 data 里替换成你想要的句子。
-  record_number_ps: 示例公网安备 00000000000000号
+  index_inform: 不管现在有多么悲伤，今后还是会顺利长大。所以别担心，未来一点都不可怕！---《铃芽之旅》
+  record_number_ps: 蒙公网安备 15078102000284号
   lazy_enable: false
-  night_logo: /images/logo-dark.png
+  night_logo: https://cos.wsjj.top/halo/logo4.png
   cloud_by_url: https://curl.qcloud.com/WcMApdVH
   website_time: 2022-05-18T00:00
   show_visit: true
@@ -94,22 +94,23 @@ basic_style:
   web_font: custom
   enable_banner: image
   carousel_options:
-  - title: 示例文章 A：主题功能总览
-    url: https://www.example.com/archives/a/
-    image: /images/cover.png
-    target: _self
-  - title: 示例文章 B：代码高亮与目录
-    url: https://www.example.com/archives/b/
-    image: /images/cover.png
-    target: _self
-  - title: 示例文章 C：侧栏小组件
-    url: https://www.example.com/archives/c/
-    image: /images/cover.png
-    target: _self
+  - title: 【容器应用系列教程】Kubernetes V1.25.11版本集群部署Docker作为容器引擎(Centos7)
+    url: https://www.wsjj.top/archives/163
+    image: https://cos.wsjj.top/halo/Fx8DI9_X0AAPYyP.jpg
+    target: _blank
+  - title: 基于Kubernetes1.20.7部署高可用集群
+    url: https://www.wsjj.top/archives/kubernetes
+    image: https://cos.wsjj.top/halo/FwkmvvzXoAEVrWy.jfif
+    target: _blank
+  - title: 在Windows系统上使用WSL部署vLLM开源大模型框架
+    url: https://www.wsjj.top/archives/vllm
+    image: https://cos.wsjj.top/halo/vllm.png
+    target: _blank
+    keyword: ''
   background_pc: https://api.sretna.cn/api/scenery/auto
-  banner_description: Example Blog
-  banner_image: /images/cover.png
-  custom_font: https://cdn.example.com/placeholder/font.ttf
+  banner_description: WangShengJJのBlog
+  banner_image: https://cos.wsjj.top/halo/VRChat04.png
+  custom_font: https://www.wsjj.top/upload/MiSans-Demibold.ttf
   keyword: ''
   night_background_mobile: https://api.sretna.cn/api/scenery/auto
   background_mobile: https://api.sretna.cn/api/scenery/auto
@@ -157,14 +158,14 @@ post:
   - read_time
   - edit
   code_fold_line: '50'
-  default_thumbnail: https://cdn.example.com/placeholder/cover.png
+  default_thumbnail: https://cos.wsjj.top/halo/logo3.png
 sidebar:
   countdown_name: 纪念日
   countdown_cycle: yearly
   music_mode: playlist
   recent_posts_pinned: false
   recent_posts_more: true
-  enable_color_character: 一句话简介，显示在个人卡与手机抽屉里。
+  enable_color_character: true
   recent_posts_num: 5
   recent_comments_num: 5
   categories_more: true
@@ -181,9 +182,9 @@ sidebar:
   wechat:
     wechat_img_face: ''
     wechat_img_face_color: '#07c261'
-    wechat_url: #
+    wechat_url: https://m.vlink.cc/mp?name=https://%E7%BD%91%E7%AC%99%E4%B9%85%E4%B9%85/WfGBu8ussiLj6Ec&mp=gh_0dbd750f2f90&path=pagesA/start/start.html&img=
     wechat_img_back_color: '#ffffff'
-    wechat_img_back: /images/wechat.png
+    wechat_img_back: https://cos.wsjj.top/halo/%E6%89%AB%E7%A0%81_%E6%90%9C%E7%B4%A2%E8%81%94%E5%90%88%E4%BC%A0%E6%92%AD%E6%A0%B7%E5%BC%8F-%E6%A0%87%E5%87%86%E8%89%B2%E7%89%88.png
     keyword: ''
   tags_num: '18'
   enable_tag_color: true
@@ -192,17 +193,14 @@ sidebar:
   - type: notice
     position: right
     hide: is-not-hidden
-    content: 这里是公告区域，可在 data 里修改
+    content: 恢复更新啦！
   - type: toc
     position: left
-    hide: is-not-hidden
-  - type: music
-    position: right
     hide: is-not-hidden
   - type: wechat
     position: right
     hide: is-not-hidden
-    title: 示例站点微信小程序
+    title: 网笙久久的博客微信小程序
     icon: ri-links-line
   - type: countdown
     position: right
@@ -229,7 +227,7 @@ sidebar:
   custom_options:
   - name: QQ聊天
     icon: ri-qq-fill
-    url: tencent://message/?uin=${10000}&Site=&Menu=yes
+    url: tencent://message/?uin=${2644373507}&Site=&Menu=yes
     icon_new:
       name: mingcute:qq-fill
       width: 1.5em
@@ -241,7 +239,7 @@ sidebar:
         1.148c-.233.781-1.299.959-1.773.295c-.136-.19-.17-.404-.209-.628"></path></svg>
   - name: Github
     icon: ri-github-fill
-    url: https://github.com/your-github
+    url: https://github.com/wsjj-official
     icon_new:
       name: mdi:github
       width: 1.5em
@@ -252,7 +250,7 @@ sidebar:
         2"></path></svg>
   - name: 给我发邮件
     icon: ri-mail-fill
-    url: mailto:you@example.com
+    url: mailto:2644373507@qq.com
     icon_new:
       name: material-symbols:mail
       width: 1.5em
@@ -261,7 +259,7 @@ sidebar:
         6v12q0 .825-.587 1.413T20 20zm8-7l8-5V6l-8 5l-8-5v2z"></path></svg>
   - name: RSS
     icon: ri-rss-fill
-    url: https://www.example.com/rss.xml
+    url: https://www.wsjj.top/rss.xml
     icon_new:
       name: material-symbols:rss-feed
       width: 1.5em
@@ -272,16 +270,16 @@ sidebar:
   notice_show_mode: index
   enable_tagcloud_color: true
   providerMirror: https://cravatar.cn/avatar/{hash}
-  netease_playlist_id: '0000000000'
+  netease_playlist_id: '8043180114'
   categories_names:
   - '426'
   - '540'
   - '440'
   - '225'
   show_tagcloud_style: false
-  color_character: 一句话简介，显示在个人卡与手机抽屉里。
+  color_character: 一件事情是幸福还是不幸，关键是你怎么去看。
   countdown_date: '2022-05-11'
-  profile_theme_button: 关注我|https://space.bilibili.com/0000000
+  profile_theme_button: 关注我|https://space.bilibili.com/219606508
 page_config:
   search:
     search_style: box
@@ -309,9 +307,9 @@ page_config:
 
     <h6>4.遵守国家法规，循序社会主义核心价值观</h6>'
   links_descriptive: ''
-  links_default_avatar: https://cdn.example.com/placeholder/avatar.png
-  links_blogger_avatar: https://cdn.example.com/placeholder/avatar.png
-  links_rss_address: https://www.example.com/rss.xml
+  links_default_avatar: https://cos.wsjj.top/halo/touxiang.png
+  links_blogger_avatar: https://www.wsjj.top/upload/touxiang.png
+  links_rss_address: https://www.wsjj.top/rss.xml
   keyword: ''
 enhance:
   effects_lantern:
